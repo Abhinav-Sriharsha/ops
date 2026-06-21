@@ -1,0 +1,89 @@
+candidate:
+  name: Abhinav Sri Harsha
+  email: abhinav932002@gmail.com
+  location: San Jose, CA
+  visa: F-1 OPT
+  opt_authorized_through: "~2029"
+  sponsorship_now: false
+  sponsorship_future: true  # circa 2029
+
+current_role:
+  title: Founding Software Engineer
+  company: Altrion.ai
+  type: full-time
+  altrion_context: |
+    Altrion.ai is a fintech portfolio analytics platform.
+    Stack: Python, FastAPI, PostgreSQL, React.js, TypeScript,
+    Plaid API, Redis, Docker, AWS ECS.
+    Key work: Plaid OAuth integration (ES256/JWKS), investment
+    holdings sync, async worker pools with asyncio backpressure,
+    full production deployment on AWS ECS.
+
+experience:
+  - company: Altrion.ai
+    title: Founding Software Engineer
+    period: Feb 2026 – Present
+    stack: [Python, FastAPI, PostgreSQL, React.js, TypeScript, Plaid API, Redis, Docker, AWS]
+  - company: Aviac Technologies
+    title: Software Engineer
+    period: Jan 2023 – Dec 2023
+    stack: [Java, Spring Boot, Kafka, Kubernetes, Jenkins]
+    note: "NO Python here. Java/Spring Boot shop only."
+  - company: Top Spot Communication
+    title: Software Engineer Intern
+    period: May 2022 – Dec 2022
+    stack: [Node.js, Express, PostgreSQL, AWS EC2]
+    context: "Auto advertising platform. Node.js/Express backend."
+
+projects:
+  approved_pool:
+    - name: Lupi
+      tags: [voice-ai, real-time, LiveKit, Deepgram, Groq, Kokoro, FastAPI, Supabase]
+      highlight: "6-state FSM, parallel 8B+70B LLM, 455ms avg TTFA"
+    - name: LearnEazy
+      tags: [RAG, LangChain, pgVector, production, 200-users]
+      highlight: "Production RAG platform, LangChain, pgVector"
+    - name: Text-to-SQL
+      tags: [LLM, LangGraph, multi-agent, Mistral-7B, LoRA, fine-tuning]
+      highlight: "80% exact-match accuracy, Mistral-7B LoRA fine-tuning"
+    - name: IPL Prediction Engine
+      tags: [ML, Scikit-learn, ROC-AUC, prediction]
+      highlight: "0.850 ROC-AUC, walk-forward validation"
+    - name: Video Processing Pipeline
+      tags: [PySpark, Airflow, AWS-S3, data-engineering, 547GB]
+      highlight: "547GB, PySpark + Airflow on AWS S3"
+    - name: Ad-RAG
+      tags: [RAG, advertising, LLM]
+    - name: Restaurant Discovery Platform
+      tags: [fullstack, React, Node.js]
+    - name: LMS
+      tags: [fullstack, education]
+    - name: Traffic Data Analysis
+      tags: [data-engineering, analytics]
+
+variants:
+  java_fullstack:
+    trigger: ["Java", "Spring Boot", "Kafka", "Kubernetes", "microservices", "J2EE"]
+    file: "templates/base.tex"
+    variant_id: java
+  python_analytics:
+    trigger: ["Python", "FastAPI", "Django", "Flask", "ML", "LLM", "AI", "RAG", "vector"]
+    file: "templates/base.tex"
+    variant_id: python
+  data_engineering:
+    trigger: ["Airflow", "Spark", "PySpark", "ETL", "pipeline", "dbt", "Kafka", "data lake"]
+    file: "templates/base.tex"
+    variant_id: de
+
+certifications:
+  - name: "Microsoft Azure AI Essentials Professional Certificate"
+    issuer: "Microsoft & LinkedIn"
+    date: "Feb 2026"
+  - name: "Docker Foundations Professional Certificate"
+    issuer: "LinkedIn Learning & Docker"
+    date: "Feb 2026"
+
+targets:
+  roles: [Backend Engineer, Full-Stack Engineer, AI/ML Engineer, Data Engineer, Software Engineer]
+  companies_applied: []
+  deal_breakers: [requires clearance, PERM filing required, citizenship required]

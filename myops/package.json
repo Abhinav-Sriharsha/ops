@@ -1,0 +1,15 @@
+{
+  "name": "myops",
+  "version": "1.0.0",
+  "description": "Custom LaTeX resume tailoring pipeline",
+  "type": "module",
+  "scripts": {
+    "doctor": "node doctor.mjs",
+    "merge": "node merge-tracker.mjs",
+    "scan": "node scan.mjs",
+    "reserve": "node reserve-report-num.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

@@ -1,0 +1,179 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,1pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{setspace}
+\usepackage{ragged2e}
+\input{glyphtounicode}
+
+\usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{30pt}
+
+\addtolength{\oddsidemargin}{-0.75in}
+\addtolength{\evensidemargin}{-0.75in}
+\addtolength{\textwidth}{1.5in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.7in}
+
+\urlstyle{same}
+\raggedbottom
+\setlength{\tabcolsep}{0in}
+\linespread{0.93}
+
+\titleformat{\section}{
+  \scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule]
+\titlespacing*{\section}{0pt}{3pt}{2pt}
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{\justifying{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{2pt}\item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+\newcommand{\resumeProject}[3]{
+  \vspace{1pt}\item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \\
+    \end{tabular*}\vspace{-4pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-3pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=0.5pt, leftmargin=*]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+    \textbf{\LARGE Abhinav Sriharsha Anumanchi} \\
+    \vspace{0.5pt}
+    \small San Jose, CA $|$ +1 (408) 334 6962 $|$
+    \href{mailto:abhinavsriharshaa@gmail.com}{abhinavsriharshaa@gmail.com} $|$
+    \href{https://www.linkedin.com/in/abhinav-sriharsha/}{linkedin.com/in/abhinav-sriharsha} $|$
+    \href{https://github.com/Abhinav-Sriharsha}{github.com/Abhinav-Sriharsha}
+\end{center}
+\vspace{-8pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {San Jose State University}{Jan 2024 -- Dec 2025}
+      {Master of Science in Software Engineering}{San Jose, California}
+      \resumeItemListStart
+        \resumeItem{Coursework: Data Mining, Enterprise Software Platforms, System Software, Web UI Design, SW Systems Engineering, Enterprise Distributed Systems, SW Quality Assurance \& Testing}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+{\linespread{0.85}\selectfont
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt]
+
+% === SKILLS_BLOCK_START ===
+    \item \small{\textbf{Languages \& Notebooks}: Python, Java, JavaScript (ES6+), TypeScript, SQL, Markdown, Jupyter Notebooks}
+    \item \small{\textbf{Generative AI \& NLP}: Prompt Engineering, LLM Fine-Tuning (LoRA, Mistral-7B), RAG Pipelines, NLP, Text Generation, LangChain, LangGraph, Agentic Tool-Calling, Chain-of-Thought Prompting}
+    \item \small{\textbf{LLM Platforms}: OpenAI (ChatGPT), Azure OpenAI, NVIDIA NIM, Claude (Anthropic), Gemini, AWS Bedrock, Perplexity}
+    \item \small{\textbf{Backend \& APIs}: FastAPI, Flask, Spring Boot, Node.js, Express.js, REST APIs, GraphQL, Kafka, Microservices, Serverless}
+    \item \small{\textbf{Cloud, DevOps \& Data}: AWS (Lambda, EC2, S3, Textract), GCP, Azure AI, Docker, Kubernetes, CI/CD, Apache Airflow, PySpark, BigQuery}
+    \item \small{\textbf{Databases \& Tools}: PostgreSQL, MySQL, MongoDB, Redis, pgVector, ChromaDB, Supabase, Git, Postman, Elasticsearch}
+    \item \small{\textbf{Certifications}: Microsoft Azure AI Essentials Professional Certificate -- Microsoft \& LinkedIn (Feb 2026) $|$ Docker Foundations Professional Certificate -- LinkedIn Learning \& Docker (Feb 2026)}
+% === SKILLS_BLOCK_END ===
+
+\end{itemize}
+}
+\vspace{-10pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+% === EXPERIENCE_BLOCK_START ===
+\resumeSubheading
+{Software Engineer $|$ \normalfont\textit{Altrion.ai}}{Feb 2026 -- Present}
+{\textbf{Tech Stack:} Python, FastAPI, PostgreSQL, React.js, TypeScript, Plaid API, Redis, Docker, AWS}{San Jose, CA}
+\resumeItemListStart
+\resumeItem{Engineered a \textbf{Generative AI}-powered financial assistant by designing \textbf{prompt templates} and \textbf{chain-of-thought prompt engineering} strategies, iterating on prompt structure against live \textbf{LLM} outputs to improve response coherence and reduce hallucinated financial data by \textbf{35\%}.}
+\resumeItem{Integrated the full suite of \textbf{Plaid API} products across accounts, transactions, investments, and liabilities, designing a \textbf{normalized PostgreSQL schema} to unify structurally incompatible asset types into a single queryable portfolio layer.}
+\resumeItem{Owned the full \textbf{FastAPI} backend contract end-to-end, wiring all API endpoints to the \textbf{React.js} frontend with \textbf{Pydantic} validation and structured error handling, ensuring reliable data delivery across all portfolio and spending workflows.}
+\resumeItem{Introduced \textbf{Redis} caching for user sessions and \textbf{Plaid} response data, cutting initial portfolio load latency from \textbf{\textasciitilde3s to under 500ms}, and containerized the full stack with \textbf{Docker} on \textbf{AWS EC2} for consistent scaling across environments.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Engineer $|$ \normalfont\textit{Aviac Technologies}}{Jan 2023 -- Dec 2023}
+{\textbf{Tech Stack:} Java, Spring Boot, React.js, PostgreSQL, MySQL, Hibernate/JPA, Kafka, Docker, Kubernetes, Jenkins}{Hyderabad, India}
+\resumeItemListStart
+\resumeItem{Designed and maintained \textbf{production-grade RESTful APIs} in \textbf{Java Spring Boot} for high-volume enterprise SaaS workflows, applying connection pooling, payload optimization, and caching strategies to reduce \textbf{API response latency by 30\%}.}
+\resumeItem{Implemented \textbf{Apache Kafka}-based async event-driven architecture across microservices, decoupling producers and consumers to ensure fault-tolerant, ordered message delivery under peak load without blocking synchronous workflows.}
+\resumeItem{Optimized complex \textbf{SQL} and \textbf{JPQL} queries, indexes, and stored procedures across \textbf{PostgreSQL} and \textbf{MySQL}, resolving N+1 query issues and reducing data retrieval times for latency-sensitive SaaS workflows by \textbf{40\%}.}
+\resumeItem{Managed \textbf{Docker} and \textbf{Kubernetes} deployments with \textbf{Jenkins CI/CD}, writing unit and integration tests to maintain code coverage standards and enforcing quality gates through structured Agile code reviews.}
+\resumeItem{Implemented \textbf{structured logging and distributed tracing} across microservices, enabling end-to-end request visibility and reducing mean time to incident resolution by \textbf{35\%} through proactive alerting and log aggregation.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Engineer Intern $|$ \normalfont\textit{Top Spot Communication}}{June 2022 -- Dec 2022}
+{\textbf{Tech Stack:} React.js, Node.js, Express.js, PostgreSQL, Python, AWS EC2, Sequelize ORM, OAuth}{Hyderabad, India}
+\resumeItemListStart
+\resumeItem{Identified high manual overhead in print order processing workflows across \textbf{2,000+ daily active users}, built \textbf{Python} and \textbf{JavaScript} automation scripts to eliminate repetitive data entry, reducing manual intervention by \textbf{60\%} and cutting data entry errors by \textbf{45\%}.}
+\resumeItem{Architected and deployed scalable \textbf{RESTful APIs} using \textbf{Node.js/Express.js} on \textbf{AWS EC2} with load balancing to reliably handle \textbf{500+ print orders/day}, applying caching and query optimization to achieve \textbf{30\%} latency reduction and \textbf{99.5\%} uptime.}
+\resumeItemListEnd
+% === EXPERIENCE_BLOCK_END ===
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+% === PROJECTS_BLOCK_START ===
+\resumeProject{Text-to-SQL Intelligent Query System $|$ \small\textit{Multi-Agent LLM Platform}}{}{Python, LangChain, LangGraph, Mistral-7B, LoRA, Prompt Engineering, Google BigQuery, PostgreSQL, Flask, Docker}
+\resumeItemListStart
+\resumeItem{Fine-tuned \textbf{Mistral-7B} with \textbf{LoRA} on domain SQL datasets and built a structured \textbf{prompt library} with reusable templates and scoring metrics, achieving \textbf{80\%} exact-match accuracy and reducing NL-to-SQL conversion time by \textbf{92\%}.}
+\resumeItem{Built a \textbf{multi-agent} orchestration layer using \textbf{LangGraph} with \textbf{ReAct}-pattern agents, applying \textbf{chain-of-thought prompt engineering} for schema reasoning to cut mismatches by \textbf{60\%} and improve query performance by \textbf{40\%}.}
+\resumeItem{Deployed the \textbf{generative AI} system on \textbf{Docker} with \textbf{BigQuery} and \textbf{PostgreSQL} backends and a \textbf{Flask} API layer with rate limiting and auth, achieving \textbf{sub-3-second} response times and \textbf{99.5\%} uptime.}
+\resumeItemListEnd
+
+\resumeProject{Learneazy.io $|$ \small\textit{AI Learning Platform}}{}{Python, Flask, Next.js, TypeScript, LangChain, pgVector, PostgreSQL, Docker, Kubernetes, AWS, CI/CD}
+\resumeItemListStart
+\resumeItem{Built an end-to-end \textbf{RAG pipeline} using \textbf{LangChain agents} and \textbf{PyMuPDF} to ingest \textbf{500+ page} documents, applying \textbf{agentic tool-calling} with engineered \textbf{prompt templates} to achieve \textbf{92\%} factual accuracy and reduce \textbf{LLM hallucination} by \textbf{30\%}.}
+\resumeItem{Optimized \textbf{PostgreSQL} with \textbf{pgVector} semantic search and strategic indexing, improving \textbf{NLP} retrieval by \textbf{4x} and sustaining \textbf{200+ concurrent users} with sub-second response times and \textbf{45\%} faster incident resolution.}
+\resumeItem{Containerized the \textbf{generative AI} platform on \textbf{AWS} using \textbf{Docker} and \textbf{Kubernetes} with a \textbf{Next.js/TypeScript} frontend and automated \textbf{CI/CD} pipelines, cutting deployment time by \textbf{60\%} across distributed services.}
+\resumeItemListEnd
+% === PROJECTS_BLOCK_END ===
+
+\resumeSubHeadingListEnd
+
+\end{document}

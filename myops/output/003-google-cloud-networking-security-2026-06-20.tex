@@ -1,0 +1,179 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,1pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{setspace}
+\usepackage{ragged2e}
+\input{glyphtounicode}
+
+\usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{30pt}
+
+\addtolength{\oddsidemargin}{-0.75in}
+\addtolength{\evensidemargin}{-0.75in}
+\addtolength{\textwidth}{1.5in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.7in}
+
+\urlstyle{same}
+\raggedbottom
+\setlength{\tabcolsep}{0in}
+\linespread{0.93}
+
+\titleformat{\section}{
+  \scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule]
+\titlespacing*{\section}{0pt}{3pt}{2pt}
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{\justifying{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{2pt}\item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+\newcommand{\resumeProject}[3]{
+  \vspace{1pt}\item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \\
+    \end{tabular*}\vspace{-4pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-3pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=0.5pt, leftmargin=*]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+    \textbf{\LARGE Abhinav Sriharsha Anumanchi} \\
+    \vspace{0.5pt}
+    \small San Jose, CA $|$ +1 (408) 334 6962 $|$
+    \href{mailto:abhinavsriharshaa@gmail.com}{abhinavsriharshaa@gmail.com} $|$
+    \href{https://www.linkedin.com/in/abhinav-sriharsha/}{linkedin.com/in/abhinav-sriharsha} $|$
+    \href{https://github.com/Abhinav-Sriharsha}{github.com/Abhinav-Sriharsha}
+\end{center}
+\vspace{-8pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {San Jose State University}{Jan 2024 -- Dec 2025}
+      {Master of Science in Software Engineering}{San Jose, California}
+      \resumeItemListStart
+        \resumeItem{Coursework: Data Mining, Enterprise Software Platforms, System Software, Web UI Design, SW Systems Engineering, Enterprise Distributed Systems, SW Quality Assurance \& Testing}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+{\linespread{0.85}\selectfont
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt]
+
+% === SKILLS_BLOCK_START ===
+    \item \small{\textbf{Languages}: Python, Java, JavaScript (ES6+), TypeScript, SQL}
+    \item \small{\textbf{Backend \& Distributed Systems}: FastAPI, Spring Boot, Node.js, Express.js, Kafka, REST APIs, Microservices, GraphQL}
+    \item \small{\textbf{Frontend}: React.js, TypeScript, Next.js}
+    \item \small{\textbf{AI/ML}: LangChain, LangGraph, RAG Pipelines, LLM Fine-Tuning (LoRA, Mistral-7B), Agentic Tool-Calling, pgVector}
+    \item \small{\textbf{Cloud \& Infra}: AWS (EC2, ECS, S3, Lambda), Docker, Kubernetes, Jenkins, CI/CD, Apache Airflow, PySpark}
+    \item \small{\textbf{Observability \& Quality}: Distributed Tracing, Sleuth, Logstash, pytest, JUnit, Code Coverage, CI/CD Quality Gates}
+    \item \small{\textbf{Databases}: PostgreSQL, MySQL, MongoDB, Redis, Supabase, BigQuery}
+    \item \small{\textbf{Certifications}: Microsoft Azure AI Essentials Professional Certificate -- Microsoft \& LinkedIn (Feb 2026) $|$ Docker Foundations Professional Certificate -- LinkedIn Learning \& Docker (Feb 2026)}
+% === SKILLS_BLOCK_END ===
+
+\end{itemize}
+}
+\vspace{-10pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+% === EXPERIENCE_BLOCK_START ===
+\resumeSubheading
+{Software Engineer $|$ \normalfont\textit{Altrion.ai}}{Feb 2026 -- Present}
+{\textbf{Stack:} Python, FastAPI, PostgreSQL, React.js, TypeScript, Plaid API, Redis, Docker, AWS ECS}{San Jose, CA}
+\resumeItemListStart
+\resumeItem{Implemented \textbf{Plaid OAuth 2.0} integration using ES256/JWKS token validation across accounts, transactions, investments, and liabilities endpoints; designed a normalized \textbf{PostgreSQL} schema to unify structurally incompatible asset types into a single queryable portfolio layer serving 150+ beta users.}
+\resumeItem{Portfolio load exceeded 3s from repeated \textbf{Plaid} API calls on every request; built a \textbf{FastAPI} async backend with Pydantic validation and \textbf{Redis} session caching and response memoization, wiring all endpoints to a \textbf{React.js/TypeScript} frontend and cutting load latency to under 480ms.}
+\resumeItem{Implemented \textbf{asyncio} worker pools with backpressure control for concurrent Plaid sync jobs, processing up to 40 parallel account refreshes without blocking the request thread, improving throughput by 3.5$\times$ under peak load.}
+\resumeItem{Containerized full stack with \textbf{Docker} and deployed on \textbf{AWS ECS} with auto-scaling policies, enabling consistent multi-environment deployments and reducing infrastructure provisioning time by 70\%.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Engineer $|$ \normalfont\textit{Aviac Technologies}}{Jan 2023 -- Dec 2023}
+{\textbf{Stack:} Java, Spring Boot, Kafka, Kubernetes, Jenkins, PostgreSQL, MySQL}{Hyderabad, India}
+\resumeItemListStart
+\resumeItem{Designed production-grade RESTful APIs in \textbf{Java Spring Boot} for high-volume enterprise SaaS workflows, applying HikariCP connection pooling, payload compression, and response caching to reduce API p95 latency from 1.8s to 620ms.}
+\resumeItem{Implemented \textbf{Apache Kafka} event-driven architecture across 6 microservices, decoupling producers and consumers to support fault-tolerant ordered message delivery at 8,000 events/min without blocking synchronous workflows.}
+\resumeItem{Optimized JPQL queries, composite indexes, and stored procedures across \textbf{PostgreSQL} and \textbf{MySQL}, resolving N+1 patterns and reducing data retrieval time for report-generation endpoints by 40\%.}
+\resumeItem{Regression failures across \textbf{Kubernetes}-deployed microservices went undetected until post-deploy; built automated unit and integration test suites across 6 \textbf{Java Spring Boot} services with \textbf{Jenkins} CI/CD quality gates and structured code review cycles, sustaining 85\%+ code coverage.}
+\resumeItem{Implemented distributed tracing and structured JSON logging across microservices using \textbf{Sleuth} and \textbf{Logstash}, enabling end-to-end request visibility and cutting mean time to resolution by 35\%.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Engineer Intern $|$ \normalfont\textit{Top Spot Communication}}{June 2022 -- Dec 2022}
+{\textbf{Stack:} Node.js, Express.js, PostgreSQL, AWS EC2}{Hyderabad, India}
+\resumeItemListStart
+\resumeItem{Built \textbf{Node.js/Express} REST APIs on \textbf{AWS EC2} with load balancing to process 500+ daily print orders, applying query optimization and connection pooling to achieve 30\% latency reduction and 99.5\% uptime across 2,000+ daily active users.}
+\resumeItem{Automated print order processing workflows using \textbf{Python} and \textbf{JavaScript} scripts, eliminating manual data entry for operations staff and reducing manual intervention by 60\% with 45\% fewer data entry errors.}
+\resumeItemListEnd
+% === EXPERIENCE_BLOCK_END ===
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+% === PROJECTS_BLOCK_START ===
+\resumeProject{Video Processing Pipeline $|$ \small\textit{Large-Scale Data Infrastructure}}{}{PySpark, Apache Airflow, AWS S3, Python}
+\resumeItemListStart
+\resumeItem{Built a 547GB video data processing pipeline on \textbf{PySpark} with multi-stage DAGs orchestrated via \textbf{Apache Airflow}, processing 12,000+ video files with parallel task execution and automatic retry on transient S3 failures.}
+\resumeItem{Implemented partitioned writes to \textbf{AWS S3} with dynamic partition pruning, reducing downstream query scan costs by 55\% and improving pipeline throughput by 2.8$\times$ versus sequential processing.}
+\resumeItemListEnd
+
+\resumeProject{Lupi $|$ \small\textit{Real-Time Distributed Voice AI System}}{}{Python, FastAPI, LiveKit, Deepgram, Groq, Kokoro TTS, Supabase}
+\resumeItemListStart
+\resumeItem{Built a 6-state FSM voice orchestration engine using \textbf{FastAPI} and \textbf{LiveKit} WebRTC, coordinating real-time audio streaming, ASR (Deepgram), and LLM inference (Groq 8B/70B) in parallel to achieve 455ms average time-to-first-audio under concurrent load.}
+\resumeItem{Implemented parallel dual-LLM routing --- lightweight 8B model for fast intent classification, 70B model for response generation --- reducing average inference latency by 38\% versus serial processing.}
+\resumeItem{Deployed on \textbf{Supabase} with Kokoro TTS output streaming, sustaining sub-500ms TTFA for 95th percentile calls across simulated 50-user load tests.}
+\resumeItemListEnd
+% === PROJECTS_BLOCK_END ===
+
+\resumeSubHeadingListEnd
+
+\end{document}
